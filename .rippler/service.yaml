@@ -1,0 +1,5 @@
+service: service-mesh-adapter
+organization: omnisphere-inc
+version: 1.0.0
+dependencies:
+  - frontend-api
